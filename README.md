@@ -70,4 +70,3 @@ Adversarial-Robustness-in-AI-Music-Detection-Research---SpecTTTra/
 
 - [x] **Phase 1 (Idea 1)**: Signal-level adversarial robustness benchmarking across 20 perturbations and dynamic pitch-augmentation fine-tuning.
 - [ ] **Phase 2 (Idea 2)**: Cross-generator Out-of-Distribution (OOD) generalization across unseen generative music models.
-- [ ] **Phase 3 (Idea 3)**: Native dual-stream explainability via temporal vs. spectral attention rollout and stream-ablation studies.

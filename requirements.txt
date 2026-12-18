@@ -1,0 +1,15 @@
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers>=4.38.0
+sonics
+timm
+librosa
+audiomentations
+scikit-learn
+scipy
+statsmodels
+pandas
+numpy
+openpyxl
+PySide6
+python-docx

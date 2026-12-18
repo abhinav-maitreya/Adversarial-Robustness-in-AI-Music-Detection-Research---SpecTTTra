@@ -1,0 +1,51 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Large Audio Datasets & Perturbed Outputs (do not commit raw audio)
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.aac
+data/
+datasets/
+DATASETS/
+Processed_datasets/
+MyBenchmark/
+MyDataset/
+
+# Model Checkpoints & Weights
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.onnx
+checkpoints/
+weights/
+
+# Experiment Tracking & Logs
+*.log
+wandb/
+runs/
+mlruns/
+
+# Environment & Secrets
+.env
+.env.local
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

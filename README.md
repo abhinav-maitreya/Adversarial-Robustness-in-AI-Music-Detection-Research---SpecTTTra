@@ -1,4 +1,4 @@
-# Adversarial Robustness in AI Music Detection — SpecTTTra
+# Adversarial Robustness in AI Music Detection — Improving SpecTTTra
 
 > **Status:** Ongoing Research (Phase 1 Complete — Signal-Level Adversarial Robustness)
 
